@@ -1,13 +1,12 @@
 # Zone Tracker
 
-A WiFi fingerprinting-based zone detection system for hospital environments. Uses a Freenove ESP32-S3 WROOM to determine which room or zone a device is in — no GPS required, just your existing WiFi infrastructure.
+A WiFi fingerprinting-based zone detection system for any environments. This project uses a Freenove ESP32-S3 WROOM to determine which room or zone a device is in using your existing WiFi infrastructure. This project is based on hospital asset tracking, a project in my ES1050 design class at Western University.
 
 ## How It Works
 
 The ESP32 scans nearby WiFi access points every 2 seconds and compares their signal strengths against stored room "fingerprints." The best match becomes the current zone, shown on an LCD display and synced to a backend server.
 
-## Hardware
-
+## Hardware [Need to install]
 - [Freenove ESP32-S3 WROOM](https://github.com/Freenove/Freenove_ESP32_S3_WROOM_Board)
 - 16x2 I2C LCD display (address `0x27`, SDA=GPIO8, SCL=GPIO9)
 
@@ -22,7 +21,7 @@ Asset Tracking/
 └── requirements.txt   # Python dependencies
 ```
 
-## Setup
+## Setup and Process
 
 ### 1. Flash the ESP32
 
